@@ -2,45 +2,32 @@ Web Scrape CLI (Node.js)
 
 A simple Node.js CLI application that extracts text from a webpage using a CSS selector and saves the result to a file.
 
-Features
 
-Accepts URL and CSS selector as command-line arguments
+Features:
 
-Fetches live web content
+Accepts URL and CSS selector as command-line arguments.
 
-Parses HTML and extracts required text
+Fetches live web content.
 
-Saves output to a file
+Parses HTML and extracts required text.
 
-Fully automated (no browser needed)
+Saves output to a file.
 
-Tech Stack
+Fully automated (no browser needed).
 
-Node.js
+Tech Stack:
 
-axios
+Node.js , axios , cheerio , yargs , fs.
 
-cheerio
-
-yargs
-
-fs
-
-Usage
-node index.js --url https://example.com --selector h1
-
-
-Optional output file:
-
-node index.js --url https://example.com --selector h1 --output result.txt
 
 Output
 
-Extracted text is saved in output.txt (or specified file)
+Extracted text is saved in output.txt (or specified file).
 
-Status messages shown in terminal
+Status messages shown in terminal.
 
-Use Cases
+
+Use Cases:
 
 News and content scraping
 
